@@ -1,0 +1,53 @@
+Multimodal Rambler Food Search metrics
+Created: 2026-05-14T14:16:50
+CLIP model: ViT-B/32
+Images: 1652
+Classes: 50
+Top-K values: [1, 5, 10, 20]
+
+Text -> Image retrieval
+-----------------------
+precision@1: 1.0000
+recall@1: 0.0710
+hit@1: 1.0000
+mrr@1: 1.0000
+map@1: 1.0000
+precision@5: 0.9680
+recall@5: 0.2398
+hit@5: 1.0000
+mrr@5: 1.0000
+map@5: 1.0000
+precision@10: 0.9280
+recall@10: 0.3710
+hit@10: 1.0000
+mrr@10: 1.0000
+map@10: 1.0000
+precision@20: 0.8970
+recall@20: 0.6135
+hit@20: 1.0000
+mrr@20: 1.0000
+map@20: 1.0000
+
+Image -> Image retrieval
+------------------------
+precision@1: 0.4274
+recall@1: 0.0127
+hit@1: 0.4274
+mrr@1: 0.4274
+map@1: 0.4274
+precision@5: 0.3568
+recall@5: 0.0511
+hit@5: 0.7215
+mrr@5: 0.5395
+map@5: 0.2850
+precision@10: 0.3173
+recall@10: 0.0910
+hit@10: 0.8123
+mrr@10: 0.5517
+map@10: 0.2261
+precision@20: 0.2638
+recall@20: 0.1483
+hit@20: 0.8856
+mrr@20: 0.5569
+map@20: 0.1662
+
