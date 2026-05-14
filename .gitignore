@@ -1,0 +1,88 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Large ML/model artifacts
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Datasets and generated results
+rambler_eda_classifier/rambler_food_dataset/
+rambler_eda_classifier/rambler_food_classifier.pt
+rambler_eda_classifier/clip_food_index.pt
+rambler_eda_classifier/rambler_eda_classifier.zip
+
+multimodal_food_search/search_results/
+
+# Generated image processing outputs
+graph_ev/photos/
+graph_ev/plot_ev.png
+
+lab3/photos/
+lab3/result_akaze/
+
+stabilization/photos/
+stabilization/stabilized_photos_crop_04/
+stabilization/*.png
+
+seamless_photo_gluing/*.jpg
+seamless_photo_gluing/*.png
+
+# Keep small UI assets unless they are explicitly ignored above
+!multimodal_food_search/assets/
+!multimodal_food_search/assets/chef_cat.jpg
+
+# Keep metric reports if they are useful for the lab report
+!multimodal_food_search/metrics/
+!multimodal_food_search/metrics/*.txt
+!multimodal_food_search/metrics/*.json
